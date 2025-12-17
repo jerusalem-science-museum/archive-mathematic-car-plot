@@ -1,0 +1,321 @@
+2025-05-13 11:25:54 - Starting Car Plotter Exhibit
+2025-05-13 11:25:54 - No joystick connected.
+2025-05-13 11:25:54 - Trying to reconnect...
+2025-05-13 13:54:26 - Starting Car Plotter Exhibit
+2025-05-13 13:54:26 - Error: Arduino not found
+2025-05-13 17:00:52 - Starting Car Plotter Exhibit
+2025-05-13 17:00:52 - Error: Arduino not found
+2025-05-13 17:01:30 - Starting Car Plotter Exhibit
+2025-05-13 17:01:30 - Found Arduino! port: COM6
+2025-05-13 17:01:30 - Connected to COM6
+2025-05-13 17:02:27 - Starting Car Plotter Exhibit
+2025-05-13 17:02:27 - Found Arduino! port: COM6
+2025-05-13 17:02:27 - Connected to COM6
+2025-05-13 17:03:38 - Starting Car Plotter Exhibit
+2025-05-13 17:03:38 - Found Arduino! port: COM6
+2025-05-13 17:03:38 - Connected to COM6
+2025-05-13 17:06:28 - Starting Car Plotter Exhibit
+2025-05-13 17:06:29 - Found Arduino! port: COM6
+2025-05-13 17:06:29 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-13 17:06:30 - Found Arduino! port: COM6
+2025-05-13 17:06:30 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-13 17:06:31 - Found Arduino! port: COM6
+2025-05-13 17:06:31 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-13 17:06:32 - Found Arduino! port: COM6
+2025-05-13 17:06:32 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-13 17:06:33 - Found Arduino! port: COM6
+2025-05-13 17:06:33 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-13 17:06:34 - Found Arduino! port: COM6
+2025-05-13 17:06:34 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-13 17:06:35 - Found Arduino! port: COM6
+2025-05-13 17:06:35 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-13 17:06:36 - Found Arduino! port: COM6
+2025-05-13 17:06:36 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-13 17:06:37 - Found Arduino! port: COM6
+2025-05-13 17:06:37 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-13 17:06:38 - Found Arduino! port: COM6
+2025-05-13 17:06:38 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-13 17:06:39 - Found Arduino! port: COM6
+2025-05-13 17:06:39 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-13 17:07:18 - Starting Car Plotter Exhibit
+2025-05-13 17:07:18 - Found Arduino! port: COM6
+2025-05-13 17:07:18 - Connected to COM6
+2025-05-13 17:08:52 - Starting Car Plotter Exhibit
+2025-05-13 17:08:52 - Found Arduino! port: COM6
+2025-05-13 17:08:52 - Connected to COM6
+2025-05-13 17:09:09 - Starting Car Plotter Exhibit
+2025-05-13 17:09:09 - Found Arduino! port: COM6
+2025-05-13 17:09:09 - Connected to COM6
+2025-05-13 17:10:21 - Starting Car Plotter Exhibit
+2025-05-13 17:10:21 - Found Arduino! port: COM6
+2025-05-13 17:10:21 - Connected to COM6
+2025-05-13 17:11:09 - Starting Car Plotter Exhibit
+2025-05-13 17:11:10 - Found Arduino! port: COM6
+2025-05-13 17:11:10 - Connected to COM6
+2025-05-13 17:13:03 - Starting Car Plotter Exhibit
+2025-05-13 17:13:03 - Found Arduino! port: COM6
+2025-05-13 17:13:03 - Connected to COM6
+2025-05-13 17:13:13 - Starting Car Plotter Exhibit
+2025-05-13 17:13:13 - Found Arduino! port: COM6
+2025-05-13 17:13:13 - Connected to COM6
+2025-05-13 17:13:33 - Starting Car Plotter Exhibit
+2025-05-13 17:13:33 - Found Arduino! port: COM6
+2025-05-13 17:13:33 - Connected to COM6
+2025-05-13 17:14:05 - Starting Car Plotter Exhibit
+2025-05-13 17:14:05 - Found Arduino! port: COM6
+2025-05-13 17:14:05 - Connected to COM6
+2025-05-13 17:14:54 - Starting Car Plotter Exhibit
+2025-05-13 17:14:54 - Found Arduino! port: COM6
+2025-05-13 17:14:54 - Connected to COM6
+2025-05-13 17:16:42 - Starting Car Plotter Exhibit
+2025-05-13 17:16:43 - Found Arduino! port: COM6
+2025-05-13 17:16:43 - Connected to COM6
+2025-05-13 17:22:04 - Starting Car Plotter Exhibit
+2025-05-13 17:22:04 - Found Arduino! port: COM6
+2025-05-13 17:22:04 - Connected to COM6
+2025-05-13 17:22:52 - Starting Car Plotter Exhibit
+2025-05-13 17:22:52 - Found Arduino! port: COM6
+2025-05-13 17:22:52 - Connected to COM6
+2025-05-13 17:23:22 - Starting Car Plotter Exhibit
+2025-05-13 17:23:22 - Found Arduino! port: COM6
+2025-05-13 17:23:22 - Connected to COM6
+2025-05-13 17:23:52 - Starting Car Plotter Exhibit
+2025-05-13 17:23:52 - Found Arduino! port: COM6
+2025-05-13 17:23:52 - Connected to COM6
+2025-05-13 17:23:58 - Starting Car Plotter Exhibit
+2025-05-13 17:23:59 - Found Arduino! port: COM6
+2025-05-13 17:23:59 - Connected to COM6
+2025-05-13 17:24:55 - Starting Car Plotter Exhibit
+2025-05-13 17:24:55 - Found Arduino! port: COM6
+2025-05-13 17:24:55 - Connected to COM6
+2025-05-13 17:24:59 - Error reading from serial, Arduino probably disconnected
+2025-05-13 17:24:59 - Arduino disconnected... Going to default settings
+2025-05-13 17:24:59 - Trying to reconnect to Arduino...
+2025-05-13 17:24:59 - Error: Arduino not found
+2025-05-13 17:25:14 - Found Arduino! port: COM6
+2025-05-13 17:25:14 - Connected to COM6
+2025-05-13 17:27:18 - Starting Car Plotter Exhibit
+2025-05-13 17:27:19 - Found Arduino! port: COM6
+2025-05-13 17:27:19 - Connected to COM6
+2025-05-13 17:32:07 - Starting Car Plotter Exhibit
+2025-05-13 17:32:07 - Found Arduino! port: COM6
+2025-05-13 17:32:07 - Connected to COM6
+2025-05-13 17:33:27 - Starting Car Plotter Exhibit
+2025-05-13 17:33:27 - Found Arduino! port: COM6
+2025-05-13 17:33:27 - Connected to COM6
+2025-05-13 17:42:26 - Starting Car Plotter Exhibit
+2025-05-13 17:42:27 - Found Arduino! port: COM6
+2025-05-13 17:42:27 - Connected to COM6
+2025-05-13 17:43:45 - Starting Car Plotter Exhibit
+2025-05-13 17:43:46 - Found Arduino! port: COM6
+2025-05-13 17:43:46 - Connected to COM6
+2025-05-13 17:49:00 - Starting Car Plotter Exhibit
+2025-05-13 17:49:01 - Found Arduino! port: COM6
+2025-05-13 17:49:01 - Connected to COM6
+2025-05-13 18:44:17 - Starting Car Plotter Exhibit
+2025-05-13 18:44:17 - Found Arduino! port: COM6
+2025-05-13 18:44:17 - Connected to COM6
+2025-05-14 12:14:49 - Starting Car Plotter Exhibit
+2025-05-14 12:14:50 - Found Arduino! port: COM6
+2025-05-14 12:14:50 - Connected to COM6
+2025-05-14 12:15:06 - Starting Car Plotter Exhibit
+2025-05-14 12:15:06 - Found Arduino! port: COM6
+2025-05-14 12:15:06 - Connected to COM6
+2025-05-14 13:51:03 - Starting Car Plotter Exhibit
+2025-05-14 13:51:03 - Error: Arduino not found
+2025-05-14 13:52:02 - Starting Car Plotter Exhibit
+2025-05-14 13:52:02 - Error: Arduino not found
+2025-05-14 14:08:54 - Starting Car Plotter Exhibit
+2025-05-14 14:08:54 - No joystick connected.
+2025-05-14 14:08:54 - Trying to reconnect...
+2025-05-14 14:31:10 - Starting Car Plotter Exhibit
+2025-05-14 14:31:10 - Error: Arduino not found
+2025-05-14 20:09:30 - Starting Car Plotter Exhibit
+2025-05-14 20:09:30 - Error: Arduino not found
+2025-05-14 20:22:10 - Starting Car Plotter Exhibit
+2025-05-14 20:22:10 - Found Arduino! port: COM6
+2025-05-14 20:22:10 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:11 - Found Arduino! port: COM6
+2025-05-14 20:22:11 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:12 - Found Arduino! port: COM6
+2025-05-14 20:22:12 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:13 - Found Arduino! port: COM6
+2025-05-14 20:22:13 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:14 - Found Arduino! port: COM6
+2025-05-14 20:22:14 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:15 - Found Arduino! port: COM6
+2025-05-14 20:22:15 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:16 - Found Arduino! port: COM6
+2025-05-14 20:22:16 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:17 - Found Arduino! port: COM6
+2025-05-14 20:22:17 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:18 - Found Arduino! port: COM6
+2025-05-14 20:22:18 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:19 - Found Arduino! port: COM6
+2025-05-14 20:22:19 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:20 - Found Arduino! port: COM6
+2025-05-14 20:22:20 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:21 - Found Arduino! port: COM6
+2025-05-14 20:22:21 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:22 - Found Arduino! port: COM6
+2025-05-14 20:22:22 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:23 - Found Arduino! port: COM6
+2025-05-14 20:22:23 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:24 - Found Arduino! port: COM6
+2025-05-14 20:22:24 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:25 - Found Arduino! port: COM6
+2025-05-14 20:22:25 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:26 - Found Arduino! port: COM6
+2025-05-14 20:22:26 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:27 - Found Arduino! port: COM6
+2025-05-14 20:22:27 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:28 - Found Arduino! port: COM6
+2025-05-14 20:22:28 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:29 - Found Arduino! port: COM6
+2025-05-14 20:22:29 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:30 - Found Arduino! port: COM6
+2025-05-14 20:22:30 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:31 - Found Arduino! port: COM6
+2025-05-14 20:22:31 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:32 - Found Arduino! port: COM6
+2025-05-14 20:22:32 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:33 - Found Arduino! port: COM6
+2025-05-14 20:22:33 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:35 - Found Arduino! port: COM6
+2025-05-14 20:22:35 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:36 - Found Arduino! port: COM6
+2025-05-14 20:22:36 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:37 - Found Arduino! port: COM6
+2025-05-14 20:22:37 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:38 - Found Arduino! port: COM6
+2025-05-14 20:22:38 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:39 - Found Arduino! port: COM6
+2025-05-14 20:22:39 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:40 - Found Arduino! port: COM6
+2025-05-14 20:22:40 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:41 - Found Arduino! port: COM6
+2025-05-14 20:22:41 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:42 - Found Arduino! port: COM6
+2025-05-14 20:22:42 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:43 - Found Arduino! port: COM6
+2025-05-14 20:22:43 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:44 - Found Arduino! port: COM6
+2025-05-14 20:22:44 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:45 - Found Arduino! port: COM6
+2025-05-14 20:22:45 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:46 - Found Arduino! port: COM6
+2025-05-14 20:22:46 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:47 - Found Arduino! port: COM6
+2025-05-14 20:22:47 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:48 - Found Arduino! port: COM6
+2025-05-14 20:22:48 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:49 - Found Arduino! port: COM6
+2025-05-14 20:22:49 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:50 - Found Arduino! port: COM6
+2025-05-14 20:22:50 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:51 - Found Arduino! port: COM6
+2025-05-14 20:22:51 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:52 - Found Arduino! port: COM6
+2025-05-14 20:22:52 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:53 - Found Arduino! port: COM6
+2025-05-14 20:22:53 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:54 - Found Arduino! port: COM6
+2025-05-14 20:22:54 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:55 - Found Arduino! port: COM6
+2025-05-14 20:22:55 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:56 - Found Arduino! port: COM6
+2025-05-14 20:22:56 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:57 - Found Arduino! port: COM6
+2025-05-14 20:22:57 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:58 - Found Arduino! port: COM6
+2025-05-14 20:22:58 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:22:59 - Found Arduino! port: COM6
+2025-05-14 20:22:59 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:00 - Found Arduino! port: COM6
+2025-05-14 20:23:00 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:01 - Found Arduino! port: COM6
+2025-05-14 20:23:01 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:02 - Found Arduino! port: COM6
+2025-05-14 20:23:02 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:03 - Found Arduino! port: COM6
+2025-05-14 20:23:03 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:04 - Found Arduino! port: COM6
+2025-05-14 20:23:04 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:05 - Found Arduino! port: COM6
+2025-05-14 20:23:05 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:06 - Found Arduino! port: COM6
+2025-05-14 20:23:06 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:07 - Found Arduino! port: COM6
+2025-05-14 20:23:07 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:08 - Found Arduino! port: COM6
+2025-05-14 20:23:08 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:09 - Found Arduino! port: COM6
+2025-05-14 20:23:09 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:10 - Found Arduino! port: COM6
+2025-05-14 20:23:10 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:11 - Found Arduino! port: COM6
+2025-05-14 20:23:11 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:12 - Found Arduino! port: COM6
+2025-05-14 20:23:12 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:13 - Found Arduino! port: COM6
+2025-05-14 20:23:13 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:14 - Found Arduino! port: COM6
+2025-05-14 20:23:14 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:15 - Found Arduino! port: COM6
+2025-05-14 20:23:15 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:16 - Found Arduino! port: COM6
+2025-05-14 20:23:16 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:17 - Found Arduino! port: COM6
+2025-05-14 20:23:17 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:18 - Found Arduino! port: COM6
+2025-05-14 20:23:18 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:19 - Found Arduino! port: COM6
+2025-05-14 20:23:19 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:21 - Found Arduino! port: COM6
+2025-05-14 20:23:21 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:22 - Found Arduino! port: COM6
+2025-05-14 20:23:22 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:23 - Found Arduino! port: COM6
+2025-05-14 20:23:23 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:24 - Found Arduino! port: COM6
+2025-05-14 20:23:24 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:25 - Found Arduino! port: COM6
+2025-05-14 20:23:25 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:26 - Found Arduino! port: COM6
+2025-05-14 20:23:26 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:27 - Found Arduino! port: COM6
+2025-05-14 20:23:27 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:28 - Found Arduino! port: COM6
+2025-05-14 20:23:28 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:29 - Found Arduino! port: COM6
+2025-05-14 20:23:29 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:30 - Found Arduino! port: COM6
+2025-05-14 20:23:30 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:31 - Found Arduino! port: COM6
+2025-05-14 20:23:31 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:32 - Found Arduino! port: COM6
+2025-05-14 20:23:32 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:33 - Found Arduino! port: COM6
+2025-05-14 20:23:33 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:34 - Found Arduino! port: COM6
+2025-05-14 20:23:34 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:35 - Found Arduino! port: COM6
+2025-05-14 20:23:35 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:36 - Found Arduino! port: COM6
+2025-05-14 20:23:36 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:37 - Found Arduino! port: COM6
+2025-05-14 20:23:37 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:38 - Found Arduino! port: COM6
+2025-05-14 20:23:38 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:39 - Found Arduino! port: COM6
+2025-05-14 20:23:39 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:40 - Found Arduino! port: COM6
+2025-05-14 20:23:40 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:41 - Found Arduino! port: COM6
+2025-05-14 20:23:41 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:42 - Found Arduino! port: COM6
+2025-05-14 20:23:42 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:43 - Found Arduino! port: COM6
+2025-05-14 20:23:43 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
+2025-05-14 20:23:44 - Found Arduino! port: COM6
+2025-05-14 20:23:44 - Error: Could not open serial port COM6 - could not open port 'COM6': PermissionError(13, 'Access is denied.', None, 5)
